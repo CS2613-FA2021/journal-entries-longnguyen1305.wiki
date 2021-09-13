@@ -1,5 +1,5 @@
 # Welcome to the Long's Journal wiki!
-## Python
+## [Python](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Python)
 ## JavaScript
 ## Racket
 ## Matlab/Octave
