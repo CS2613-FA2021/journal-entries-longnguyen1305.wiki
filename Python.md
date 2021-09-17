@@ -1,4 +1,5 @@
 # Journal Entry Week 2
+Python is fairly simple. We don't need to declare data types for each variable we create!
 ## Inheritance
 ### Create a Parent class:
 Example: a class named ```dog```, with parameters ```name``` and ```weight```, and a ```getName``` method.
