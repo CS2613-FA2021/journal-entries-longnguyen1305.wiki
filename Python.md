@@ -28,4 +28,6 @@ class smallDog(dog):
         self.age = age
 ```
 We use the ```super()``` function to make sure ```smallDog``` inherits ```name``` and ```weight``` from ```dog```.  
-Notice we can simply add a new parameter ```age``` for ```smallDog``` like we did above!
+Notice we can simply add a new parameter ```age``` for ```smallDog``` like we did above!  
+  
+The source for the information above can be found [here](https://www.w3schools.com/python/python_inheritance.asp)!
