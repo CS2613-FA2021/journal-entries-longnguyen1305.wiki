@@ -33,7 +33,7 @@ Notice we can simply add a new parameter ```age``` for ```smallDog``` like we di
 The source for the information above can be found [here](https://www.w3schools.com/python/python_inheritance.asp)!  
   
 ### Inherit class from a different file
-Assume class ```dog``` is in the file ```Dogs.py``` and class ```smallDog``` is in a different file, we do:  
+Assume class ```dog``` is in the file ```Dogs.py``` and the child class ```smallDog``` is in a different file, we do:  
 **1)**
 ```python
 import Dogs
