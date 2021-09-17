@@ -1,6 +1,6 @@
 # Journal Entry Week 2
-Python is fairly simple. We don't need to declare data types for each variable we create!  
-Indentation is important since curly brackets aren't be used to signify the scope of a block of code.
+**Python** is fairly simple. We don't need to declare **data types** for each variable we create!  
+**Indentation** is important since {**curly brackets**} aren't be used to signify the scope of a block of code.
 ## Inheritance
 ### Create a Parent class:
 Example: a class named ```dog```, with parameters ```name``` and ```weight```, and a ```getName``` method.
