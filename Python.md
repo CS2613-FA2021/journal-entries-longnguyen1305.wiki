@@ -52,4 +52,20 @@ class smallDog(dog):
         super().__init__(name, weight)
         self.age = age
 ```
-[Link to the source!](https://stackoverflow.com/questions/40237354/how-to-inherit-class-from-different-file)
+[Link to the source!](https://stackoverflow.com/questions/40237354/how-to-inherit-class-from-different-file)  
+## Methods/Functions
+### toString()
+```python
+def __str__(self):
+        return f"Name: {self.name}\tWeight: {self.weight}"
+```
+### round()
+Example: round a number to 2 decimal places.
+```python
+x = 2.475
+print(round(x, 2))
+```
+Output:
+```python
+2.48
+```
