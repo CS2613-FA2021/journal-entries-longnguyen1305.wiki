@@ -70,3 +70,41 @@ Output:
 2.48
 ```
 [Link for source here!](https://www.programiz.com/python-programming/methods/built-in/round)
+
+## Input
+Users' input will always be strings! To get the input as an integer, we need to convert the input into an integer:
+```python
+user_input = int(input('How old are you?: '))
+```
+[Link for source here!](https://stackoverflow.com/questions/33977659/how-do-i-compare-a-string-and-an-integer-in-python)  
+
+## If-else statement
+The syntax for [if-else statement](https://www.programiz.com/python-programming/if-elif-else):
+```python
+if x == 2:
+    print("It's 2!")
+else:
+    print("It's not 2")
+```
+
+## Arrays
+### Ways to [declare an array](https://www.w3schools.com/python/python_arrays.asp)
+```python
+list = []                       #do not know the elements
+list = ["one", "two", "three"]  #know the elements
+```
+If we **do not know** which elements will be in the array, we use ```append()``` function to add elements to an array.  
+We can also create [a list of objects!](https://www.geeksforgeeks.org/how-to-create-a-list-of-object-in-python-class/)
+```python
+list = []
+
+list.append(dog("Bull", 10.5))
+list.append(dog("Wolf", 12))
+list.append(dog("Boy", 7))
+```
+### For loop
+We can use [for loop](https://www.w3schools.com/python/python_for_loops.asp) to loop through the array elements.
+```python
+for x in list:
+  print(x.getName())
+```
