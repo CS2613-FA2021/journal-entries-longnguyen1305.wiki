@@ -30,4 +30,24 @@ class smallDog(dog):
 We use the ```super()``` function to make sure ```smallDog``` inherits ```name``` and ```weight``` from ```dog```.  
 Notice we can simply add a new parameter ```age``` for ```smallDog``` like we did above!  
   
-The source for the information above can be found [here](https://www.w3schools.com/python/python_inheritance.asp)!
+The source for the information above can be found [here](https://www.w3schools.com/python/python_inheritance.asp)!  
+  
+### Inherit class from a different file
+Assume class ```dog``` is in the file ```Dogs.py``` and class ```smallDog``` is in a different file, we do:  
+**1)**
+```python
+import Dogs
+class smallDog(Dogs.dog):
+    def __init__(self, name, weight, age):
+        super().__init__(name, weight)
+        self.age = age
+```
+**2)**
+```python
+from Dogs import dog
+class smallDog(dog):
+    def __init__(self, name, weight, age):
+        super().__init__(name, weight)
+        self.age = age
+```
+[Link to the source!](https://stackoverflow.com/questions/40237354/how-to-inherit-class-from-different-file)
