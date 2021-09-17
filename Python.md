@@ -18,3 +18,14 @@ print(newDog.getName(), "is a good dog!")
 ```
 And the output will be:
 > Bull is a good dog!
+
+### Create a Child class:
+Example: a class named ```smallDog``` inherits the properties and methods from ```dog``` class:
+```python
+class smallDog(dog):
+    def __init__(self, name, weight, age):
+        super().__init__(name, weight)
+        self.age = age
+```
+We use the ```super()``` function to make sure ```smallDog``` inherits ```name``` and ```weight``` from ```dog```.  
+Notice we can simply add a new parameter ```age``` for ```smallDog``` like we did above!
