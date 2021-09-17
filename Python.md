@@ -1,1 +1,1 @@
-New entry
+# Journal Entry Week 2
