@@ -36,6 +36,7 @@ Name: Luck      Weight: 4       Days: 2
 ```
 Or, we can also do:
 ```javascript
+//class Dog here
 const newDog = new Dog("Luck", 4, 2);
 const puts = (...any) => console.log(...any.map(String));
 puts(newDog);
