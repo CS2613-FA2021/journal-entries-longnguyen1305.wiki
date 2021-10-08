@@ -31,3 +31,14 @@ Output:
 [1, 2, 3]
 ```
 [Source here!](https://stackoverflow.com/questions/16819222/how-to-return-dictionary-keys-as-a-list-in-python)
+## Arrays within an array
+### Sort
+If we want to sort an array according to the ```nth element``` in _**subarray**_, we do:
+```python
+sortData = data.copy()
+if order == 'Ascending':
+    sortData.sort(key = lambda x: x[1])
+elif order == 'Descending':
+    sortData.sort(key = lambda x: x[10], reverse = True)
+```
+This means we will sort the array based on the ```2nd element``` of the **subarray** in _ascending order_, or ```11th element``` of the **subarray** in _descending order_! [Source here!](https://www.geeksforgeeks.org/python-sort-list-according-second-element-sublist/)
