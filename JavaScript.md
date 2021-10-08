@@ -1,1 +1,1 @@
-New Entry
+Now Entry
