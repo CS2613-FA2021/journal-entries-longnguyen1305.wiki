@@ -46,6 +46,16 @@ To get the same output! [Source here!](https://stackoverflow.com/questions/63075
 There are 3 ways to declare a variable:
 ```javascript
 var a = 1;
+```
+```var``` can be ```redeclared``` and _**not**_ have ```Block Scope```.  
+_______________
+```javascript
 let b = 2;
+```
+```let``` **_cannot_** be ```redeclared``` and have ```Block Scope```.  
+_______________
+
+```javascript
 const c = 3;
 ```
+```const``` **_cannot_** be ```redeclared``` and have ```Block Scope```, and especially _**cannot be reassigned**_.  
