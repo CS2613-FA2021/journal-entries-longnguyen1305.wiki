@@ -2,7 +2,7 @@
 JavaScript is a cross-platform, object-oriented scripting language used to make interactive web pages.  
 Java and JavaScript are **_kind of similar_** in terms of syntax although **_there are still differences!_**  
 Some of the similarities include the use of ```{}``` to identify a block scope and ```;``` to mark the end of an instruction!
-# Classes
+# [Classes](https://www.w3schools.com/js/js_class_intro.asp)
 ## Create a class and its methods
 Kind of similar to Java, we do:
 ```javascript
@@ -42,3 +42,10 @@ const puts = (...any) => console.log(...any.map(String));
 puts(newDog);
 ```
 To get the same output! [Source here!](https://stackoverflow.com/questions/6307514/is-it-possible-to-override-javascripts-tostring-function-to-provide-meaningfu)
+# [Variables](https://www.w3schools.com/js/js_variables.asp)
+There are 3 ways to declare a variable:
+```javascript
+var a = 1;
+let b = 2;
+const c = 3;
+```
