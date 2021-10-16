@@ -9,5 +9,6 @@ class SmallDog extends Dog{
         let price = this.weight/10 * 19.99 * this.daysStaying/7 * 10 * 1.15;
         return(price);
     }
+}
 ```
 We use ```super()``` to get the attributes from the parent class.
