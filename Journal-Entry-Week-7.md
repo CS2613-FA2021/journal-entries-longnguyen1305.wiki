@@ -17,3 +17,19 @@ class SmallDog extends dog.Dog{
     ...
 }
 ```
+# [String split()](https://www.w3schools.com/jsref/jsref_split.asp)
+To split a string into an array of substrings, we do:
+```javascript
+let dogInput = ['Spot, 15.5, 4', 'Rufus, 12, 3', 'Spot', 'Spot'];
+let dogInfo = dogInput[0].split(", ");
+//Output
+dogInfo = ['Spot', '15.5', '4'];
+```
+# [Array splice()](https://www.w3schools.com/Jsref/jsref_splice.asp)
+To remove an element off an array:
+```javascript
+let dogList = ['Spot, 15.5, 4', 'Rufus, 12, 3', 'Spot', 'Spot'];
+dogList.splice(0, 1);
+//Output
+dogInfo = ['Rufus, 12, 3', 'Spot', 'Spot'];
+```
