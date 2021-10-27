@@ -53,3 +53,13 @@ switch(expression) {
     //code
 }
 ```
+# Supported Paradigms
+JavaScript is a multi-paradigm programming language. It supports ```object-oriented```, ```functional```, and ```procedural``` programming.  
+[JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript?retiredLocale=vi) is a ```scripting language``` intended to be used alongside a mark-up language like HTML for adding functionality and interactivity to sites in the browser.  
+### [Object-Oriented Programming](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS)
+JavaScript uses special functions called constructor functions to define and initialize objects and their features. In object-oriented programming, the application state is usually shared and colocated with methods in objects.
+### [Functional Programming](https://opensource.com/article/17/6/functional-javascript)
+It encourages us to write ```pure functions```, which help avoid shared state, mutable data, and side effects.  
+[Functional programming](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0) is ```declarative rather than imperative```, and the application state flows through ```pure functions``` (opposite with object-oriented programming).
+### [Procedural Programming](https://academind.com/tutorials/functional-vs-oop-vs-procedural)
+JavaScript is a procedural programming language because it is all about writing ```procedures```. The program will execute the code in order.
