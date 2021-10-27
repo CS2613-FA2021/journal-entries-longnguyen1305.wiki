@@ -28,4 +28,8 @@ To round a number, for example, to 2 decimal places:
 ```javascript
 let number = 7/3;
 return number.toFixed(2);
+//Output
+2.33
+//Output without toFixed()
+2.3333333333333335
 ```
