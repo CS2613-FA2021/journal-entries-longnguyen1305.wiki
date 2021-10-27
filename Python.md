@@ -1,2 +1,2 @@
 # [Inheritance, Functions, Input, Arrays, and Conditional Statements](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Journal-Entry-Week-2)
-# [Journal Entry Week 4](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Journal-Entry-Week-4)
+# [Files, Dictionary, and String/Array manipulation](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Journal-Entry-Week-4)
