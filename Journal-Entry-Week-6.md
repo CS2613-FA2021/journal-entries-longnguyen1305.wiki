@@ -23,3 +23,9 @@ This is fun!!!
 We are the same :)
 */
 ```
+# Rounding
+To round a number, for example, to 2 decimal places:
+```javascript
+let number = 7/3;
+return number.toFixed(2);
+```
