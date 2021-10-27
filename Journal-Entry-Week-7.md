@@ -48,3 +48,11 @@ let dogInfo = dogInput[0].split(", ");
 //Output
 dogInfo = ['Spot', '15.5', '4'];
 ```
+# [Hash Table](https://www.freecodecamp.org/news/javascript-hash-table-associative-array-hashing-in-js/)
+If we want to create a list of paired values, like ```dictionary``` in **python**, we can use Hash Table:
+```javascript
+let dict = {
+  Long: "A+",
+  Dave: "C"
+}
+```
