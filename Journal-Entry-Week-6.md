@@ -33,5 +33,18 @@ return number.toFixed(2);
 //Output without toFixed()
 2.3333333333333335
 ```
-# Loops
-Loops like ```while loop``` and ```for loop``` have the same syntax as Java! 
+# Loops and Conditional statements
+Loops like ```while loop```, ```for loop``` and conditional statements like ```if-else```, ```switch``` have the same syntax as Java!
+[Switch Statement:](https://www.w3schools.com/js/js_switch.asp)
+```javascript
+switch(expression) {
+  case x:
+    //code
+    break;
+  case y:
+    //code
+    break;
+  default:
+    //code
+}
+```
