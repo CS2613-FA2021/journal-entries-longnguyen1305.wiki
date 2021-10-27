@@ -1,5 +1,14 @@
-# Data types
-There are only 3 primary primitive data types: ```string```, ```number```, and ```boolean```. ```String``` and ```boolean``` are the same as other programming languages, but the ```number``` data type is different. We do not need to declare different variable types for different types of numbers (integer, double, float).
+# Data types, structures, and libraries
+There are only 3 primary primitive **data types**: ```string```, ```number```, and ```boolean```. ```String``` and ```boolean``` are the same as other programming languages, but the ```number``` data type is different. We do not need to declare different variable types for different types of numbers (integer, double, float).   
+
+**Array** in Javascript are kind of the same as in Java. It is used to store multiple values in a single variable.
+
+Javascript contains helpful **libraries** and modules for us to use:
+JQUERY, simplifies HTML, DOM, CSS - Good for Web Development.
+REACT JS, helps developers build UI's - Most widely used and very "smart".
+D3.js, document manipulations based on data - Supports HTML, CSS, SVG.
+JEST is used for unit testing and integration testing in Javascript. It is quiet simple to implement and by following the Jest docs linked here you can set up simple equivalence tests.
+
 # [Inheritance](https://www.w3schools.com/js/js_class_inheritance.asp)
 To create a class inheritance, we use the ```extends``` keyword.
 ```javascript
