@@ -53,6 +53,42 @@ switch(expression) {
     //code
 }
 ```
+# Asynchronous programming
+We can use ```async``` function with ```Promise``` and ```await``` to do asynchronous programming!  
+For example, to calculate the sum of a 2D array asynchronously, we do:
+```javascript
+async function addRow(row){
+    let runningSum = 0;
+    for(let i = 0; i < row.length; i++){
+        runningSum += row[i];
+    }
+    return Promise.resolve(runningSum);
+}//This function return a promise that will calculate the sum of a row of the 2D array.
+
+async function getSumAsync(){
+    var asyncStart = new Date().getTime();
+
+    let promiseArray = [];
+    for(let i = 0; i < matrix.length; i++){
+        promiseArray[i] = addRow(matrix[i]);
+    }
+
+	await Promise.all(promiseArray).then(
+	    rowSums => {
+            let runningSum = 0;
+	        for(let i = 0; i < rowSums.length; i++){
+	            runningSum += rowSums[i];
+	        }
+            console.log("Async answer: " + runningSum);
+
+            var asyncEnd = new Date().getTime();
+            console.log("Time: " + (asyncEnd - asyncStart));
+	    }
+	);//This await Promise.all() do all the promises above at the same time!
+	
+}
+```
+
 # Supported Paradigms
 JavaScript is a multi-paradigm programming language. It supports ```object-oriented```, ```functional```, and ```procedural``` programming.  
 [JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript?retiredLocale=vi) is a ```scripting language``` intended to be used alongside a mark-up language like HTML for adding functionality and interactivity to sites in the browser.  
