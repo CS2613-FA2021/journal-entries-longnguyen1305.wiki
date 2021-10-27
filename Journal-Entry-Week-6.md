@@ -63,3 +63,7 @@ It encourages us to write ```pure functions```, which help avoid shared state, m
 [Functional programming](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0) is ```declarative rather than imperative```, and the application state flows through ```pure functions``` (opposite with object-oriented programming).
 ### [Procedural Programming](https://academind.com/tutorials/functional-vs-oop-vs-procedural)
 JavaScript is a procedural programming language because it is all about writing ```procedures```. The program will execute the code in order.
+## [Pass by value](https://www.javascripttutorial.net/javascript-pass-by-value/)
+In JavaScript, all function arguments are always passed by value. Changes that we make to the arguments inside a function will not affect the passing variables that are from outside of the function.
+## [Dynamically typed language](https://levelup.gitconnected.com/understanding-javascript-coercion-in-a-dynamically-typed-language-8807d6331fa2)
+JavaScript does not require the explicit declaration of the variables before they’re used. Again, we **DO NOT** need to declare variable types when we declare a variable. JS variables can change type dynamically.
