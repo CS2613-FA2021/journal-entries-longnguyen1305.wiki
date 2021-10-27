@@ -1,3 +1,3 @@
 # [Classes and Variables](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Journal-Entry-Week-5)
-# [Data Structures/Libraries, Supported Paradigms and Comments, Rounding, Loops](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Journal-Entry-Week-6)
+# [Data Structures/Libraries, Supported Paradigms and Comments, Rounding, Loops, Asynchronous programming](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Journal-Entry-Week-6)
 # [Import/Export, Array, Hash Table, and Under the Hood](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Journal-Entry-Week-7)
