@@ -61,7 +61,7 @@ I personally really like JavaScript! If we have already known Java, learning the
   
 I ```LOVE``` JavaScript because:  
 Different from ```Java``` but the same as ```Python```, it can execute statements without the main method!  
-A simple language to introduce us to asynchronous programming.  
+A simple language to introduce us to asynchronous programming. Unlike Java and Python, where we need to use ```Thread object```, we can simply use ```Promise``` with ```async``` and ```await``` to do asynchronous programming.  
 Mainly used for web development, which is also very profitable and easy to learn.  
 Companies, businesses, corporations LOVE it. Super popular in the real-world environment. Literally, all front-end developer positions require knowledge of JavaScript.  
   
