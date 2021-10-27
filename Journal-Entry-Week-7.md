@@ -19,7 +19,9 @@ class SmallDog extends dog.Dog{
 }
 ```
 # Array
-Declaring an array is the same as Java.
+Declaring an array is the same as Java.  
+Each element is indexed, with index 0 as the first value.  
+We can get the length of an array by doing ```array.length```.
 ## Add elements
 ### [push()](https://www.w3schools.com/js/js_arrays.asp)
 To add an element into an array, we simply do:
