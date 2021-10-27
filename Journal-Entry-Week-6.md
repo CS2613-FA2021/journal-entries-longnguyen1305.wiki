@@ -3,11 +3,8 @@ There are only 3 primary primitive **data types**: ```string```, ```number```, a
 
 **Array** in Javascript are kind of the same as in Java. It is used to store multiple values in a single variable.
 
-Javascript contains helpful **libraries** and modules for us to use:
-JQUERY, simplifies HTML, DOM, CSS - Good for Web Development.
-REACT JS, helps developers build UI's - Most widely used and very "smart".
-D3.js, document manipulations based on data - Supports HTML, CSS, SVG.
-JEST is used for unit testing and integration testing in Javascript. It is quiet simple to implement and by following the Jest docs linked here you can set up simple equivalence tests.
+Javascript contains many helpful **libraries** and modules for us. There are around 83 libraries and some popular JS Libraries are:  
+jQUERY is good for Web Development, REACT JS helps developers build UI's, JEST is used for unit testing and integration testing, and many others like D3.js, Node.js, Anime.js,...
 
 # [Inheritance](https://www.w3schools.com/js/js_class_inheritance.asp)
 To create a class inheritance, we use the ```extends``` keyword.
