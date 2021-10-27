@@ -84,9 +84,9 @@ async function getSumAsync(){
             var asyncEnd = new Date().getTime();
             console.log("Time: " + (asyncEnd - asyncStart));
 	    }
-	);//This await Promise.all() do all the promises above at the same time!
+	);
 	
-}
+}//This await Promise.all() do all the promises above at the same time!
 ```
 
 # Supported Paradigms
