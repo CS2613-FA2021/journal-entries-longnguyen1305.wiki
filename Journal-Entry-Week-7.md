@@ -26,6 +26,8 @@ To add an element into an array, we simply do:
 ```javascript
 const array = ["What", "a", "good"];
 array.push("day");
+//Output
+array = ["What", "a", "good", "day"];
 ```
 ## Remove elements
 ### [Array splice()](https://www.w3schools.com/Jsref/jsref_splice.asp)
