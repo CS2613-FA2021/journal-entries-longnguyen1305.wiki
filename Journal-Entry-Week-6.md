@@ -33,3 +33,5 @@ return number.toFixed(2);
 //Output without toFixed()
 2.3333333333333335
 ```
+# Loops
+Loops like ```while loop``` and ```for loop``` have the same syntax as Java! 
