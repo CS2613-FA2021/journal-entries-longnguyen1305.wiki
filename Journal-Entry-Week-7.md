@@ -60,11 +60,11 @@ let dict = {
 I personally really like JavaScript! If we have already known Java, learning the new syntax would NOT be a problem since they are kind of similar.  
   
 I ```LOVE``` JavaScript because:  
-Different from ```Java``` but the same as ```Python```, it can execute statements without the main method!  
-A simple language to introduce us to asynchronous programming. Unlike Java and Python, where we need to use ```Thread object```, we can simply use ```Promise``` with ```async``` and ```await``` to do asynchronous programming.  
-Mainly used for web development, which is also very profitable and easy to learn.  
-Companies, businesses, corporations LOVE it. Super popular in the real-world environment. Literally, all front-end developer positions require knowledge of JavaScript.  
+- Different from ```Java``` but the same as ```Python```, it can execute statements without the main method!  
+- A simple language to introduce us to asynchronous programming. Unlike Java and Python, where we need to use ```Thread object```, we can simply use ```Promise``` with ```async``` and ```await``` to do asynchronous programming.  
+- Mainly used for web development, which is also very profitable and easy to learn.  
+- Companies, businesses, corporations LOVE it. Super popular in the real-world environment. Literally, all front-end developer positions require knowledge of JavaScript.  
   
 But I also ```HATE``` it because:  
-When it comes to ```inheritance``` from file to file, JS requires ```a bit more work``` since we have to export and import the objects.  
-If we do not intend to do web development in the future, we will hardly be using JavaScript again.
+- When it comes to ```inheritance``` from file to file, JS requires **a bit more work** since we have to ```export``` and ```import``` the objects.  
+- If we do not intend to do web development in the future, we will hardly be using JavaScript again.
