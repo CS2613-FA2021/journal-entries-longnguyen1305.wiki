@@ -24,6 +24,8 @@ In any ```operation```, the ```operator``` goes before the ```operands```.
 (and #t #f)  ;#f
 (or #t #f)   ;#t
 ```
+At the start of each program, we usually have ```#lang racket```.
+To work with shapes and colors, we can also have ```#lang slideshow```.
 # Define
 We can simply use ```define``` to declare any variables, functions, lists!
 ## Define a variable
