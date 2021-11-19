@@ -114,3 +114,11 @@ To read an XML file, we do:
 ;reading an XML file named test1
 (define test1 (load-xexpr "test1.xml"))
 ```
+## Extract information
+We can use ```se-path*/list``` to extract all of the **entries** from a **playlist**, or all **resources** from a **producer**,...
+```racket
+;return all entries from a playlist in test1.xml
+(se-path*/list '(playlist) test1)
+;return the attribute value from entry 'in'
+(se-path* '(entry #:in) test1)
+```
