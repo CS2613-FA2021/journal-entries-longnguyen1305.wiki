@@ -90,6 +90,10 @@ We can use ```cons``` to add values into a list, or ```append``` to join two lis
 # Read XML file
 To read an XML file, we do:
 ```racket
+(require xml)
+(require xml/path)
+(require rackunit)
+
 ;Loads the data and converts it to an X-expr
 (define (load-xexpr path)
  (define cleaner (eliminate-whitespace '(property) not))
