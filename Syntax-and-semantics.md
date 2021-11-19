@@ -87,3 +87,14 @@ We can use ```cons``` to add values into a list, or ```append``` to join two lis
 (cons 4 '(1 2 3))       ;'(4 1 2 3)
 (append '(1 2) '(3 4))  ;'(1 2 3 4)
 ```
+# Read XML file
+To read an XML file, we do:
+```racket
+;Loads the data and converts it to an X-expr
+(define (load-xexpr path)
+ (define cleaner (eliminate-whitespace '(property) not))
+ (xml->xexpr (cleaner (document-element (read-xml/document (open-input-file path))))))
+
+;Binds test1 to the X-expr.
+(define test1 (load-xexpr "test1.xml"))  ;reading an XML file named test1
+```
