@@ -50,6 +50,19 @@ list1
 (- function3 2)
 ;Output: 5
 ```
+# Conditional statement
+Most of the time we use ```cond``` to create a conditional statement:
+```racket
+(define (is-smaller number comparer)
+  (cond
+    [(< number comparer) "Smaller!"]
+    [else "No! It's bigger!"]
+    )
+  )
+
+(is-smaller 2 5)  ;"Smaller!"
+(is-smaller 5 2)  ;"No! It's bigger!"
+```
 # Loop
 In racket, we use ```recursion``` to loop!
 ```racket
