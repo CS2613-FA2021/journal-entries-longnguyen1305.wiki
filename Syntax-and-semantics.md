@@ -11,7 +11,7 @@ comments...
 |#
 ```
 ## Code order
-In any ```operation```, the ```operator``` goes before the ```operands```.
+In _**any**_ ```operation```, the ```operator``` goes before the ```operands```.
 ```racket
 ;Basic Math
 (+ 2 1)  ;2+1
