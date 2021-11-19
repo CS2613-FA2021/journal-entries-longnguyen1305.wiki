@@ -25,7 +25,8 @@ In any ```operation```, the ```operator``` goes before the ```operands```.
 (or #t #f)   ;#t
 ```
 At the start of each program, we usually have ```#lang racket```.  
-```#lang slideshow``` will provide us with additional shapes and colors.
+```#lang slideshow``` will provide us with additional shapes and colors.  
+The ```result``` of an ```operation``` will be _**automatically**_ printed to the terminal after its execution!
 # Define
 We can simply use ```define``` to declare any variables, functions, lists!
 ## Define a variable
