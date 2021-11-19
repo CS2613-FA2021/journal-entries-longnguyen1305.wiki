@@ -110,10 +110,6 @@ To read an XML file, we do:
 We can create shapes with colors with ```#lang slideshow``` in Racket:
 ```racket
 #lang slideshow
-
-(cons (colorize (ellipse 25 50) "red")
-      (cons (colorize (filled-rectangle 50 50) "blue")
-            (colorize (filled-ellipse 50 50) "orange")
-       )
-)
+(standard-fish 200 100 #:color "chartreuse")
 ```
+![Fish](https://www.asumu.xyz/blog/img/posts/2018-03-31-making-the-most-of-lang-slideshow/pict_3.png)
