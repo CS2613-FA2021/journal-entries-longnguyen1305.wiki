@@ -81,3 +81,9 @@ In racket, we use ```recursion``` to loop!
 (find-sum '(3 6 1))
 ;Output: 10
 ```
+# List
+We can use ```cons``` to add values into a list, or ```append``` to join two lists into one list:
+```racket
+(cons 4 '(1 2 3))       ;'(4 1 2 3)
+(append '(1 2) '(3 4))  ;'(1 2 3 4)
+```
