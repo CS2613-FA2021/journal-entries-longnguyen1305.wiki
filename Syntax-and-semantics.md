@@ -24,8 +24,8 @@ In any ```operation```, the ```operator``` goes before the ```operands```.
 (and #t #f)  ;#f
 (or #t #f)   ;#t
 ```
-At the start of each program, we usually have ```#lang racket```.
-To work with shapes and colors, we can also have ```#lang slideshow```.
+At the start of each program, we usually have ```#lang racket```.  
+```#lang slideshow``` will provide us with additional shapes and colors.
 # Define
 We can simply use ```define``` to declare any variables, functions, lists!
 ## Define a variable
@@ -102,5 +102,6 @@ To read an XML file, we do:
  (xml->xexpr (cleaner (document-element (read-xml/document (open-input-file path))))))
 
 ;Binds test1 to the X-expr.
-(define test1 (load-xexpr "test1.xml"))  ;reading an XML file named test1
+;reading an XML file named test1
+(define test1 (load-xexpr "test1.xml"))
 ```
