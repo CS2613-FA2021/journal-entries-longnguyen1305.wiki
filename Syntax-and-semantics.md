@@ -25,8 +25,8 @@ In any ```operation```, the ```operator``` goes before the ```operands```.
 (or #t #f)   ;#t
 ```
 At the start of each program, we usually have ```#lang racket```.  
-```#lang slideshow``` will provide us with additional shapes and colors.  
-The ```result``` of an ```operation``` will be _**automatically**_ printed to the terminal after its execution!
+We can also use ```#lang slideshow``` to have additional shapes and colors.  
+The ```result``` of an ```operation``` will always be _**automatically**_ printed to the terminal after the execution!
 # Define
 We can simply use ```define``` to declare any variables, functions, lists!
 ## Define a variable
@@ -105,4 +105,15 @@ To read an XML file, we do:
 ;Binds test1 to the X-expr.
 ;reading an XML file named test1
 (define test1 (load-xexpr "test1.xml"))
+```
+# Slide Show
+We can create shapes with colors with ```#lang slideshow``` in Racket:
+```racket
+#lang slideshow
+
+(cons (colorize (ellipse 25 50) "red")
+      (cons (colorize (filled-rectangle 50 50) "blue")
+            (colorize (filled-ellipse 50 50) "orange")
+       )
+)
 ```
