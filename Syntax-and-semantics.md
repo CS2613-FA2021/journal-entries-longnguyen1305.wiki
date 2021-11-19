@@ -19,6 +19,10 @@ In any ```operation```, the ```operator``` goes before the ```operands```.
 (* 2 1)  ;2*1
 (/ 2 1)  ;2/1
 (+ (* 1 2) 3)  ;(1*2)+3
+
+;Boolean
+(and #t #f)  ;#f
+(or #t #f)   ;#t
 ```
 # Define
 We can simply use ```define``` to declare any variables, functions, lists!
