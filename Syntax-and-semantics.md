@@ -28,7 +28,7 @@ At the start of each program, we usually have ```#lang racket```.
 We can also use ```#lang slideshow``` to have additional shapes and colors.  
 The ```result``` of an ```operation``` will always be _**automatically**_ printed to the terminal after the execution!
 # Define
-We can simply use ```define``` to declare any variables, functions, lists!
+We can simply use ```define``` to **declare** any variables, lists, and functions!
 ## Define a variable
 ```racket
 (define variable1 7)
