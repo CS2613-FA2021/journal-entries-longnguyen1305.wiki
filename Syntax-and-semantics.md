@@ -44,11 +44,16 @@ list1
 ```
 ## Define a function
 ```racket
-(define function1 (- 6 2))
-(define function2 (/ 9 3))
-(define function3 (+ function1 function2))
-(- function3 2)
-;Output: 5
+(define (function1 value)
+  (+ value 1)
+  )
+
+(define (function2 value1 value2)
+  (= value1 value2)
+  )
+
+(function1 3)    ;4
+(function2 4 5)  ;#f
 ```
 # Conditional statement
 Most of the time we use ```cond``` to create a conditional statement:
