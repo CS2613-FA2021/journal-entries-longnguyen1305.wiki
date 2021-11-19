@@ -50,3 +50,16 @@ list1
 (- function3 2)
 ;Output: 5
 ```
+# Loop
+In racket, we use ```recursion``` to loop!
+```racket
+(define (find-sum lst)
+  (cond
+    [(empty? lst) 0]
+    [else (+ (first lst) (find-sum (rest lst)))]
+    )
+  )
+
+(find-sum '(3 6 1))
+;Output: 10
+```
