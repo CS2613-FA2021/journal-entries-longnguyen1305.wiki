@@ -1,4 +1,4 @@
 # [Syntax and semantics](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Syntax-and-semantics)
-# [Data Structures and Libraries]()
+# [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-longnguyen1305/wiki/Data-Structures-and-Libraries)
 # [Supported Paradigms]()
 # [Under the Hood]()
