@@ -90,6 +90,14 @@ We can use ```cons``` to add values into a list, or ```append``` to join two lis
 (cons 4 '(1 2 3))       ;'(4 1 2 3)
 (append '(1 2) '(3 4))  ;'(1 2 3 4)
 ```
+# Slide Show
+We can create shapes with colors with ```#lang slideshow``` in Racket:
+```racket
+#lang slideshow
+(standard-fish 200 100 #:color "chartreuse")
+;order: shape size color
+```
+![Fish](https://www.asumu.xyz/blog/img/posts/2018-03-31-making-the-most-of-lang-slideshow/pict_3.png)
 # Read XML file
 To read an XML file, we do:
 ```racket
@@ -106,10 +114,3 @@ To read an XML file, we do:
 ;reading an XML file named test1
 (define test1 (load-xexpr "test1.xml"))
 ```
-# Slide Show
-We can create shapes with colors with ```#lang slideshow``` in Racket:
-```racket
-#lang slideshow
-(standard-fish 200 100 #:color "chartreuse")
-```
-![Fish](https://www.asumu.xyz/blog/img/posts/2018-03-31-making-the-most-of-lang-slideshow/pict_3.png)
