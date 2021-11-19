@@ -1,3 +1,25 @@
+Racket's Syntax and semantics are very different from Python and Javascript!
+# Racket basic
+## Comments
+We use ```;``` or ```#|``` to write comments:
+```racket
+;This is a comment!
+
+#|
+Block
+comments...
+|#
+```
+## Code order
+In any ```operation```, the ```operator``` goes before the ```operands```.
+```racket
+;Basic Math
+(+ 2 1)  ;2+1
+(- 2 1)  ;2-1
+(* 2 1)  ;2*1
+(/ 2 1)  ;2/1
+(+ (* 1 2) 3)  ;(1*2)+3
+```
 # Define
 We can simply use ```define``` to declare any variables, functions, lists!
 ## Define a variable
@@ -10,11 +32,17 @@ variable1
 variable2
 ;Output: "Hello"
 ```
+## Define a list
+```racket
+(define list1 '(1 2 3))
+list1
+;Output: '(1 2 3)
+```
 ## Define a function
 ```racket
-(define variable1 1)
-(define variable2 (+ 6 2))
-(- variable2 variable1)
-;(6 + 2) - 1 = 7
-;Output: 7
+(define function1 (- 6 2))
+(define function2 (/ 9 3))
+(define function3 (+ function1 function2))
+(- function3 2)
+;Output: 5
 ```
