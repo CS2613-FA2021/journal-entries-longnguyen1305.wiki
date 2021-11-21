@@ -1,1 +1,4 @@
-New Entry
+We can use Racket to both ```script``` and ```program```!  
+We [compile](https://docs.racket-lang.org/reference/compiler.html) Racket code. Programs and expressions are ```compiled automatically```. Racket uses ```raco``` tool with ```make``` command to compile a Racket module to a compiled ".zo" file, which contains the bytecode of the program.  
+Conveniently, it automatically allocates memory when we create objects and frees them when we finish using them! Source here! Therefore, we do not have direct access to memory through javascript!
+JavaScript can also control hardware through host-client, embedded JavaScript, and Node.js on single-board computers and within a browser.
