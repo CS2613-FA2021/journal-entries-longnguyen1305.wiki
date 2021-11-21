@@ -30,4 +30,4 @@ vect1
 ```
 ## [Libraries](https://beautifulracket.com/explainer/lang-line.html)
 Racket combines ```language variations``` and ```module support``` to allow users to **access different parts of the language** and **take advantage of other people's code and tools**.  
-The **language variation** is the ```#lang``` at the start of any program. We normally have ```#lang racket``` to write basic Racket programs. ```#lang slideshow``` is another **language** that let us program with shapes and colors in the **slideshow** ```module```.
+The **language variation** is the ```#lang``` at the start of any program. We normally have ```#lang racket``` to write basic Racket programs with basic operations. ```#lang slideshow``` is another **language** that let us program with shapes and colors in the **slideshow** ```module```.
