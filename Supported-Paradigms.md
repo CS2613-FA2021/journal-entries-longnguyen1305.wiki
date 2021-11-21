@@ -1,1 +1,1 @@
-New Entry
+Racket is a [multi-paradigm](https://en.wikipedia.org/wiki/Racket_(programming_language)) programming language. While Racket is mainly ```functional``` programming, it also [supports](https://news.ycombinator.com/item?id=3965897) object-oriented, logical, and procedural programming.
