@@ -11,6 +11,6 @@ Racket is ```GREAT``` because:
 - It is confusing at first, but when I am used to it, it turns out to be very ```simple```.  
 
 Racket is ```BAD``` because:
-- The syntax and Racket itself as a whole do get **VERY** ```confusing``` at first. It takes me many practices to get used to it.
+- Racket does get **VERY** ```confusing``` at first. It takes me many practices to get used to the syntax and how Racket workds.
 - It is ```more challenging``` to find a solution for a hard problem because there are ```not many resources``` on the internet for Racket.
 - Not many jobs require knowledge of Racket. I will hardly be ever using Racket again in the working environment.
