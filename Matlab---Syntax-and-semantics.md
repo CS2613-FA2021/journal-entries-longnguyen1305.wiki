@@ -58,6 +58,20 @@ Output:
   17    18    19
 %}
 ```
+### Access
+In MATLAB, an array starts at ```index 1```.
+To access the elements of an array or matrix, we follow the same coordinate format as other languages like ```row,column```:
+```matlab
+a = array(1);
+b = matrix(1,2);
+c = matrixPlus(1,3);
+
+%{
+a = 5
+b = 2
+c = 13
+%}
+```
 ## [Conditional Statements](https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html)
 ```matlab
 yourNumber = -3
@@ -99,3 +113,9 @@ end
 
 %Output: 11
 ```
+## [Read matrix from file](https://www.mathworks.com/help/matlab/ref/readmatrix.html)
+We can read from a .csv file and store its data in a matrix. Simply do:
+```matlab
+A = readmatrix("fileName.csv");
+```
+Data from all rows and columns in the .csv file is stored in matrix A now.
