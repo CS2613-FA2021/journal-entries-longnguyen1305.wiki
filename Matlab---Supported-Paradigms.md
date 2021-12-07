@@ -20,4 +20,4 @@ HelloWorld!
 ## Imperative
 MATLAB is an [imperative](https://en.wikipedia.org/wiki/Imperative_programming) language. Since MATLAB is optimized for ```procedural``` and ```imperative```, MATLAB focuses on _how_ a program operates. A MATLAB program is built from one or more procedures.
 ## [Weak dynamic typing](https://cvw.cac.cornell.edu/matlab/tips)
-Since MATLAB is ```dynamic```, we do not declare the types of variables we use. We can do rapid prototyping by reducing the number of lines of code required to declare values, functions, and classes.
+Since MATLAB is ```dynamic```, we do not need to declare the types of variables we use. Therefore, we can do things faster because the number of lines of code required to declare values, functions, and classes is reduced.
