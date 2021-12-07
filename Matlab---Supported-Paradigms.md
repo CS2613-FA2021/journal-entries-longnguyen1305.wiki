@@ -17,3 +17,5 @@ And we can call its ```method``` by:
 Hello!
 ```
 [Usually](https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-data.html), MATLAB uses ```pass-by-value``` semantics when passing arguments to functions and returning values from functions. Pass-by-Value semantics help to avoid **unnecessary copies of data** and the **possibility of corrupting workspace variables** when an error occurs in a function passed a variable by reference.
+## Imperative
+MATLAB is an [imperative](https://en.wikipedia.org/wiki/Imperative_programming) language. Since MATLAB is optimized for ```procedural``` and most procedural languages are imperative, MATLAB focuses on _how_ a program operates. A MATLAB program is fed in and executed line by line with each statement is interpreted as an instruction.
