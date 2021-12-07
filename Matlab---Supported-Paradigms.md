@@ -1,1 +1,1 @@
-Here
+[MATLAB](https://en.wikipedia.org/wiki/MATLAB) is a proprietary multi-paradigm programming language and numeric computing environment. It supports ```object-oriented```, ```functional```, ```logical```, and ```procedural programming```. MATLAB can be ```imperative```, and it _**passes**_ both ```by value``` and ```by pointer/reference```. We can use ```dynamic typing``` in MATLAB, and it supports ```polymorphism```, ```inheritance```, and ```multiple inheritances```.
