@@ -5,7 +5,7 @@ MATLAB supports [object-oriented programming](https://en.wikipedia.org/wiki/MATL
 classdef Hello
     methods
         function greet(obj)
-            disp('Hello!')
+            disp('HelloWorld!')
         end
     end
 end
@@ -14,8 +14,10 @@ And we can call its ```method``` by:
 ```matlab
 >> x = Hello();
 >> x.greet();
-Hello!
+HelloWorld!
 ```
 [Usually](https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-data.html), MATLAB uses ```pass-by-value``` semantics when passing arguments to functions and returning values from functions. Pass-by-Value semantics help to avoid **unnecessary copies of data** and the **possibility of corrupting workspace variables** when an error occurs in a function passed a variable by reference.
 ## Imperative
 MATLAB is an [imperative](https://en.wikipedia.org/wiki/Imperative_programming) language. Since MATLAB is optimized for ```procedural``` and ```imperative```, MATLAB focuses on _how_ a program operates. A MATLAB program is built from one or more procedures.
+## [Weak dynamic typing](Weak dynamic typing)
+Since MATLAB is ```dynamic```, we do not declare the types of variables we use. We can do rapid prototyping by reducing the number of lines of code required to declare values, functions, and classes.
