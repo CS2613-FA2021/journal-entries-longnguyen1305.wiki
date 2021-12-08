@@ -13,4 +13,4 @@ MATLAB is ```EXTRAORDINARY``` at:
 
 MATLAB is ```TERRIBLE``` at:
 - MATLAB does get **VERY** ```confusing``` at first. It takes me many practices to get used to the syntax and how MATLAB works.
-- It is ```more challenging``` to find a solution for a hard problem because there are ```not many resources``` on the internet for MATLAB.
+- It is ```VERY challenging``` to find a solution for a hard problem because there are exceptionally ```not many resources``` on the internet for MATLAB.
