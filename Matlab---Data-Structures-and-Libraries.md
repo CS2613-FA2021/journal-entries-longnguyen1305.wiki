@@ -18,5 +18,7 @@ title: 'PointA'
 %}
 ```
 And among many other data types, MATLAB _**accels**_ in ```graphing```!
-## [Libraries](https://www.tutorialspoint.com/matlab/matlab_commands.htm)
-MATLAB has a standard library that contains all the useful default functions. We can remove variables from memory using the ```clear``` command, and check which variables are in memory using the ```who``` or ```whos``` command. The ```disp``` command that we always use to print is here too. Also, there are very useful functions such as length, size, max, min, sort, and sum to help us do stuff with arrays, matrices, and vectors better!
+## Libraries
+MATLAB has a standard library that contains all the useful default [functions](https://www.tutorialspoint.com/matlab/matlab_commands.htm). We can remove variables from memory using the ```clear``` command, and check which variables are in memory using the ```who``` or ```whos``` command. The ```disp``` command that we always use to print is here too. Also, there are very useful functions such as ```length```, ```size```, ```max```, ```min```, ```sort```, and ```sum``` to help us do stuff with _arrays, matrices, and vectors_ **better**!  
+Last but not least, there are functions for one of the most popular features of MATLAB, ```graphs```! We can use ```plot``` to generate a xy plot, ```grid``` to display gridlines, ```hold``` to freeze the current plot, and many other things! Example of a graph:  
+![Example of a graph:](https://www.mathworks.com/help/examples/stats/win64/CreateanAddedVariablePlotExample_01.png)  
